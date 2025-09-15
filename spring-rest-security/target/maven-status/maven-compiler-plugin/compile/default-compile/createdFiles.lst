@@ -1,0 +1,10 @@
+com\securuty\BookRepository.class
+com\securuty\error\BookUnSupportedFieldPatchException.class
+com\securuty\error\BookNotFoundException.class
+com\securuty\error\CustomGlobalExceptionHandler.class
+com\securuty\Book.class
+com\securuty\StartBookApplication.class
+com\securuty\BookController.class
+com\securuty\error\validator\Author.class
+com\securuty\error\validator\AuthorValidator.class
+com\securuty\config\SpringSecurityConfig.class
